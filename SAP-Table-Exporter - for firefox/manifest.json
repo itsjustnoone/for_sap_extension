@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "SAP Table Exporter",
+  "version": "1.0",
+  "description": "استخراج بيانات جداول SAP وتصديرها إلى ملف CSV",
+  "icons": {
+    "48": "icon.png",
+    "96": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "تصدير الجدول إلى CSV",
+    "default_icon": {
+      "48": "icon.png",
+      "96": "icon.png"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "sap-table-exporter@local.addon"
+    }
+  }
+}

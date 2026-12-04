@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "SAP Table to CSV Exporter",
+  "version": "1.0",
+  "description": "استخراج جداول SAP إلى ملف CSV بضغطة زر",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "تصدير الجدول إلى CSV",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

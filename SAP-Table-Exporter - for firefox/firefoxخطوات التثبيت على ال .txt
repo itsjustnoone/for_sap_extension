@@ -1,0 +1,18 @@
+firefoxخطوات التثبيت على ال 
+
+
+افتح متصفح Firefox 
+
+واكتب في شريط العنوان: 
+
+about:debugging#/runtime/this-firefox 
+
+ثم اضغط Enter.
+
+اضغط على زر Load Temporary Add-on
+
+ادخل إلى مجلد sap-table-exporter 
+
+واختر ملف
+
+ manifest.json

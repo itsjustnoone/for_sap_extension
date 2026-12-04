@@ -1,0 +1,27 @@
+(function() {
+    // توسيع الجدول وكل الأعمدة والخلايا وإلغاء الاقتطاع (...)
+    const style = document.createElement('style');
+    style.id = 'clear-table-for-shot';
+    style.textContent = `
+        table, th, td, div, span, input {
+            max-width: none !important;
+            text-overflow: clip !important;
+            overflow: visible !important;
+            white-space: nowrap !important;
+        }
+        table {
+            width: max-content !important;
+            font-size: 14px !important;
+        }
+        th, td {
+            padding: 8px 12px !important;
+        }
+        input {
+            width: auto !important;
+            min-width: 110px !important;
+            color: #000 !important;
+            opacity: 1 !important;
+        }
+    `;
+    document.head.appendChild(style);
+})();

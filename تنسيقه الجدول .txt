@@ -1,0 +1,15 @@
+(function() {
+    // البحث عن الجدول الرئيسي في الصفحة
+    const table = document.querySelector('table[role="grid"], table.sapMListTbl, table');
+    if (!table) { alert('لم يتم العثور على الجدول'); return; }
+    
+    // استخراج الجدول وتنسيقه في صفحة نظيفة للطباعة
+    const clone = table.cloneNode(true);
+    document.body.innerHTML = '';
+    document.body.style.overflow = 'visible';
+    document.body.style.height = 'auto';
+    document.body.style.background = '#fff';
+    clone.style.width = '100%';
+    clone.style.borderCollapse = 'collapse';
+    document.body.appendChild(clone);
+})();
